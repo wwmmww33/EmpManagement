@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EmpManagement.API/EmpManagement.API.csproj" />
+  <Project Path="EmpManagement.Common/EmpManagement.Common.csproj" />
+  <Project Path="EmpManagement.Models/EmpManagement.Models.csproj" />
+  <Project Path="EmpManagement.Services/EmpManagement.Services.csproj" />
+</Solution>
